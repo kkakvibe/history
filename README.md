@@ -28,7 +28,7 @@
 ## 출처
 
 - 설명: 국사편찬위원회 우리역사넷, 한국민족문화대백과사전, 국가유산청, 국립중앙박물관을 비롯한 국립박물관, 국가기록원, 국립민속박물관, 문화체육관광부, 서울특별시, 강동구, 수원시, 산청군, 인천 검단선사박물관, 유네스코, 국제기념물유적협의회, 유엔 식량농업기구, 국제올림픽위원회, 메트로폴리탄 미술관, 영국박물관, 영국 국립도서관, 미국 스미스소니언, 미국 의회도서관, 미국 항공우주국, 미국 해양대기청, 국립중앙과학관, 국립해양유산연구소, 국립중앙도서관, 국립공원공단, 외교부, 경상북도, 시카고 미술관의 자료를 참고해 새로 썼어요
-- 사진 34장(크기를 줄이고 잘랐어요). 한국관광공사 포토코리아 사진은 공공누리 제1유형이고, 나머지는 아래와 같아요
+- 사진 33장(크기를 줄이고 잘랐어요). 한국관광공사 포토코리아 사진은 공공누리 제1유형이고, 나머지는 아래와 같아요
 <!-- 사진 목록 -->
   - 조각보: [원본](https://commons.wikimedia.org/wiki/File:1996.372_-_Wrapping_Cloth%2C_Pojagi.jpg), 시카고 미술관, CC0
   - 갓: [원본](https://commons.wikimedia.org/wiki/File:Danwon-Ssireum.jpg), 국립중앙박물관, 김홍도 ‘씨름’의 한 부분, 공공누리 제1유형
@@ -39,7 +39,6 @@
   - 온돌 굴뚝: [원본](https://commons.wikimedia.org/wiki/File:Korea-Seoul-Namsangol-03.jpg), Klaus314, 퍼블릭 도메인
   - 씨름: [원본](https://commons.wikimedia.org/wiki/File:Danwon-Ssireum.jpg), 국립중앙박물관, 공공누리 제1유형
   - 방패연: [원본](https://commons.wikimedia.org/wiki/File:Shield-shaped_Kite%28Bangpaeyeon%29_and_Kite_Reel%2C_Jegi_%281%29.jpg), 고려, CC BY 4.0
-  - 수표교: [원본](https://commons.wikimedia.org/wiki/File:%EC%88%98%ED%91%9C%EA%B5%90_%EC%A0%84%EA%B2%BD_%28%EC%B4%AC%EC%98%81%EB%85%84%EB%8F%84_2015%EB%85%84%29.jpg), 국가유산청, 공공누리 제1유형
   - 월인천강지곡 활자판: [원본](https://commons.wikimedia.org/wiki/File:Worin_cheon-gang-ji-gok_movable_type_%28replica%29%2C_1447_-_Korean_Culture_Museum%2C_Incheon_Airport%2C_Seoul%2C_South_Korea_-_DSC00793.JPG), Daderot, CC0
   - 동의보감: [원본](https://commons.wikimedia.org/wiki/File:%EB%8F%99%EC%9D%98%EB%B3%B4%EA%B0%90%28319-2%29.jpg), 국가유산청, 공공누리 제1유형
   - 석빙고: [원본](https://commons.wikimedia.org/wiki/File:%EB%B3%B4%EB%AC%BC_%EC%A0%9C1739%ED%98%B8_%EC%B0%BD%EB%85%95_%EC%98%81%EC%82%B0_%EC%84%9D%EB%B9%99%EA%B3%A0%282011%EB%85%84_%EA%B5%AD%EB%B3%B4%2C%EB%B3%B4%EB%AC%BC_%EC%A7%80%EC%A0%95%EB%B3%B4%EA%B3%A0%EC%84%9C%29.jpg), 국가유산청, 공공누리 제1유형
