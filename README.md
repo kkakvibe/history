@@ -4,7 +4,7 @@
 
 ## 할 수 있는 것
 
-- **역사 이야기 128장:** 우리 역사 64장, 세계 역사 32장, 생활과 발명 32장이에요. 이야기마다 '만나기 → 알아보기 → 박사 되기' 세 깊이가 있어요. 시대는 선사와 고조선, 삼국과 가야, 통일신라 발해 고려, 조선으로 나눴어요. 세계 역사는 첫 문명, 옛 나라들, 길과 만남, 발명과 발견으로 나눴어요.
+- **역사 이야기 160장:** 우리 역사 64장, 세계 역사 64장, 생활과 발명 32장이에요. 이야기마다 '만나기 → 알아보기 → 박사 되기' 세 깊이가 있어요. 시대는 선사와 고조선, 삼국과 가야, 통일신라 발해 고려, 조선으로 나눴어요. 세계 역사는 첫 문명, 옛 나라들, 길과 만남, 발명과 발견으로 나눴어요.
 - **나란히 보기:** 같은 때 세계와 우리나라에 무엇이 있었는지 함께 봐요.
 - **역사 놀이 15가지:** 옛집 둘러보기, 발명품 작동해 보기, 달라져 온 길, 옛 그림 속으로, 발명이 간 길, 유물 발굴하기, 깨진 유물 맞추기, 무엇에 썼을까?, 옛날과 오늘, 시간 기차 태우기, 누구일까요?, 성 쌓기, 어느 시대일까?, 어느 나라일까?, 같은 때 찾기
 - **주제 퀴즈:** 이야기를 읽고 주제마다 퀴즈를 풀어요.
@@ -28,7 +28,7 @@
 ## 출처
 
 - 설명: 국사편찬위원회 우리역사넷, 한국민족문화대백과사전, 국가유산청, 국립중앙박물관을 비롯한 국립박물관, 국가기록원, 국립민속박물관, 문화체육관광부, 서울특별시, 강동구, 수원시, 산청군, 인천 검단선사박물관, 유네스코, 국제기념물유적협의회, 유엔 식량농업기구, 국제올림픽위원회, 메트로폴리탄 미술관, 영국박물관, 영국 국립도서관, 미국 스미스소니언, 미국 의회도서관, 미국 항공우주국, 미국 해양대기청, 국립중앙과학관, 국립해양유산연구소, 국립중앙도서관, 국립공원공단, 외교부, 경상북도, 시카고 미술관의 자료를 참고해 새로 썼어요
-- 사진 33장(크기를 줄이고 잘랐어요). 한국관광공사 포토코리아 사진은 공공누리 제1유형이고, 나머지는 아래와 같아요
+- 사진 57장(크기를 줄이고 잘랐어요). 한국관광공사 포토코리아 사진은 공공누리 제1유형이고, 나머지는 아래와 같아요
 <!-- 사진 목록 -->
   - 조각보: [원본](https://commons.wikimedia.org/wiki/File:1996.372_-_Wrapping_Cloth%2C_Pojagi.jpg), 시카고 미술관, CC0
   - 갓: [원본](https://commons.wikimedia.org/wiki/File:Danwon-Ssireum.jpg), 국립중앙박물관, 김홍도 ‘씨름’의 한 부분, 공공누리 제1유형
@@ -39,8 +39,10 @@
   - 온돌 굴뚝: [원본](https://commons.wikimedia.org/wiki/File:Korea-Seoul-Namsangol-03.jpg), Klaus314, 퍼블릭 도메인
   - 씨름: [원본](https://commons.wikimedia.org/wiki/File:Danwon-Ssireum.jpg), 국립중앙박물관, 공공누리 제1유형
   - 방패연: [원본](https://commons.wikimedia.org/wiki/File:Shield-shaped_Kite%28Bangpaeyeon%29_and_Kite_Reel%2C_Jegi_%281%29.jpg), 고려, CC BY 4.0
+  - 보신각: [원본](https://commons.wikimedia.org/wiki/File:20240413_Bosingak_02.jpg), Jjw, CC BY 4.0
   - 월인천강지곡 활자판: [원본](https://commons.wikimedia.org/wiki/File:Worin_cheon-gang-ji-gok_movable_type_%28replica%29%2C_1447_-_Korean_Culture_Museum%2C_Incheon_Airport%2C_Seoul%2C_South_Korea_-_DSC00793.JPG), Daderot, CC0
   - 동의보감: [원본](https://commons.wikimedia.org/wiki/File:%EB%8F%99%EC%9D%98%EB%B3%B4%EA%B0%90%28319-2%29.jpg), 국가유산청, 공공누리 제1유형
+  - 지게: [원본](https://commons.wikimedia.org/wiki/File:%28Porter_carrying_clay_pots_strapped_to_A-frame_on_his_back%29_%284095353619%29.jpg), 코넬 대학교 도서관, 저작권 제한 없음
   - 석빙고: [원본](https://commons.wikimedia.org/wiki/File:%EB%B3%B4%EB%AC%BC_%EC%A0%9C1739%ED%98%B8_%EC%B0%BD%EB%85%95_%EC%98%81%EC%82%B0_%EC%84%9D%EB%B9%99%EA%B3%A0%282011%EB%85%84_%EA%B5%AD%EB%B3%B4%2C%EB%B3%B4%EB%AC%BC_%EC%A7%80%EC%A0%95%EB%B3%B4%EA%B3%A0%EC%84%9C%29.jpg), 국가유산청, 공공누리 제1유형
   - 가마솥: [원본](https://commons.wikimedia.org/wiki/File:%EC%95%84%EA%B6%81%EC%9D%B4%EC%99%80_%EA%B0%80%EB%A7%88%EC%86%A5.jpg), revi, CC BY 2.0 kr
   - 구들 자리: [원본](https://commons.wikimedia.org/wiki/File:Baekje_Ondol_site.jpg), Puzzlet Chung, 퍼블릭 도메인
@@ -52,6 +54,26 @@
   - 김홍도 씨름: [원본](https://commons.wikimedia.org/wiki/File:Danwon-Ssireum.jpg), 국립중앙박물관, 공공누리 제1유형
   - 김홍도 무동: [원본](https://commons.wikimedia.org/wiki/File:Danwon_Mudong.jpg), 국립중앙박물관, 공공누리 제1유형
   - 김홍도 자리 짜기: [원본](https://commons.wikimedia.org/wiki/File:Danwon_Jarijjagi.jpg), 공유마당, 퍼블릭 도메인
+  - 우르의 지구라트: [원본](https://commons.wikimedia.org/wiki/File:Ziggarat_of_Ur_001.jpg), Tla2006, 퍼블릭 도메인
+  - 만리장성: [원본](https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg), Severin.stalder, CC BY-SA 3.0
+  - 병마용: [원본](https://commons.wikimedia.org/wiki/File:Terracotta_warriors_pit1.jpg), Sepi, 퍼블릭 도메인
+  - 그리스 항아리: [원본](https://commons.wikimedia.org/wiki/File:Terracotta_hydria_%28water_jar%29_MET_DP102371_%28cropped%29.jpg), 메트로폴리탄 미술관, CC0
+  - 판테온: [원본](https://commons.wikimedia.org/wiki/File:Pantheon%2C_Rome%2C_ceiling%2C_2013-03-07.jpg), Szilas, CC0
+  - 사마르칸트: [원본](https://commons.wikimedia.org/wiki/File:RegistanSquare_Samarkand.jpg), Gustavo Jeronimo, CC BY 2.0
+  - 코끼리 시계: [원본](https://commons.wikimedia.org/wiki/File:%22The_Elephant_Clock%22%2C_Folio_from_a_Book_of_the_Knowledge_of_Ingenious_Mechanical_Devices_by_al-Jazari_MET_DP234075.jpg), 메트로폴리탄 미술관, CC0
+  - 메로에 피라미드: [원본](https://commons.wikimedia.org/wiki/File:Pyramids_at_Meroe_-_Sudan.jpg), Dbxsoul, CC BY 3.0
+  - 랄리벨라 바위 교회: [원본](https://commons.wikimedia.org/wiki/File:Lalibela%2C_san_giorgio%2C_esterno_24.jpg), Sailko, CC BY 3.0
+  - 호류지: [원본](https://commons.wikimedia.org/wiki/File:Horyu-ji_Kondo_and_Five-story_Pagoda_2022.jpg), ONO Masanobu, CC0
+  - 호쿨레아: [원본](https://commons.wikimedia.org/wiki/File:Hokule%27aSailing2009.jpg), HongKongHuey, CC BY 2.0
+  - 피렌체 대성당: [원본](https://commons.wikimedia.org/wiki/File:Duomo_Brunelleschi_Florence_terrace_Uffizi.jpg), Jebulon, CC0
+  - 피라미드: [원본](https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg), Douwe C. van der Zee, CC BY-SA 4.0
+  - 파르테논 신전: [원본](https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg), Steve Swayne, CC BY 2.0
+  - 콜로세움: [원본](https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg), FeaturedPics, CC BY-SA 4.0
+  - 페르세폴리스: [원본](https://commons.wikimedia.org/wiki/File:2018-09-21_Iran%2C_Persepolis%2C_Tachara_%28from_the_southeast%29.jpg), Laurens R. Krol, CC BY 4.0
+  - 치첸이트사: [원본](https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg), Daniel Schwen, CC BY-SA 4.0
+  - 마추픽추: [원본](https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_2023_%28012%29.jpg), Draceane, CC BY-SA 4.0
+  - 고려청자: [원본](https://commons.wikimedia.org/wiki/File:%EC%B2%AD%EC%9E%90_%EC%83%81%EA%B0%90_%EA%B5%AC%EB%A6%84_%ED%95%99_%EB%AC%B4%EB%8A%AC_%EB%A7%A4%EB%B3%91_%EA%B3%A0%EB%A0%A4-%E9%9D%91%E7%A3%81%E8%B1%A1%E5%B5%8C%E9%9B%B2%E9%B6%B4%E6%96%87%E6%A2%85%E7%94%81_%E9%AB%98%E9%BA%97-Maebyeong_decorated_with_cranes_and_clouds_MET_DP240197.jpg), 메트로폴리탄 미술관, CC0
+  - 조선의 나전 옷상자: [원본](https://commons.wikimedia.org/wiki/File:%EB%82%98%EC%A0%84_%EC%B9%A0_%EB%AA%A8%EB%9E%80_%EB%84%9D%EC%BF%A8_%EB%AC%B4%EB%8A%AC_%EC%98%B7%EC%83%81%EC%9E%90-%EC%A1%B0%EC%84%A0-%E8%9E%BA%E9%88%BF%E6%BC%86%E7%89%A1%E4%B8%B9%E5%94%90%E8%8D%89%E6%96%87%E8%A1%A3%E7%AE%B1%E5%AD%90_%E6%9C%9D%E9%AE%AE-Clothing_box_decorated_with_peony_scrolls_MET_DP704158.jpg), 메트로폴리탄 미술관, CC0
 <!-- 끝 -->
   - 강화 고인돌, 반구천의 암각화, 익산 미륵사지 석탑, 공주 공산성, 경주 불국사, 창덕궁, 종묘, 수원 화성: 한국관광공사 포토코리아, 공공누리 제1유형. 찍은 사람은 앱 안에 있어요
   - 경복궁 광화문: [원본](https://commons.wikimedia.org/wiki/File:%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg), 서울관광 아카이브, 공공누리 제1유형
