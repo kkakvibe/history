@@ -710,6 +710,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 .trv .lnm{font-size:clamp(11px,calc(16*var(--px)),20px);word-break:break-all}
 @media(max-width:699px){.gm.m-way .inf b{display:none}}
 .rnm .art>svg.pic{position:absolute;inset:6%;width:88%;height:88%;max-width:none;max-height:none}.rnm .art{position:relative}
+/*fx>*/header .ori:not(#x#y#z){overflow:visible!important}header .ori:not(#x#y#z)::before{content:"";position:absolute;inset:-4px -5px;z-index:0}header .ori:not(#x#y#z){position:relative!important}html body header .avtag.avtag{font-size:max(12px,calc(12*var(--px,1px)))}.how li,.how dt,.how dd{font-size:max(14px,.95em)}@media(min-width:700px) and (orientation:landscape) and (min-height:561px){.fld.many{gap:calc(7*var(--px))}.fld.many>button :is(.pic,svg){width:min(calc(48*var(--px)),5.4svh);height:min(calc(48*var(--px)),5.4svh)}.fld.many>button{gap:2px;padding-block:2px}.fld.fld .sg button{min-height:min(calc(40*var(--px)),5svh)}}/*<fx*/
 </style>
 </head>
 <body>
@@ -717,7 +718,7 @@ html body .st-b{padding-bottom:3px!important}html body .st-b>button:not([hidden]
 <div id="toast" role="status" hidden></div>
 <script>
 'use strict';
-const VERSION = 'v26.12.27.16.09';
+const VERSION = 'v26.12.30.16.42';
 // 씨앗이 같으면 같은 차례
 function seeded(seed) {
   let h = 1779033703 ^ String(seed).length;
